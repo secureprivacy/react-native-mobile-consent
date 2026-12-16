@@ -15,3 +15,21 @@ export const AppConfig = {
         ? 'IOS_SECONDARY_APP_ID'
         : '',
 };
+
+export interface LaunchConfig {
+  primaryAppId?: string;
+  secondaryAppId?: string;
+}
+
+/**
+ * App IDs passed at launch override the ones above, so the example can run against any
+ * environment without editing this file. An empty secondary ID is kept as "".
+ */
+export const applyLaunchConfig = ({ primaryAppId, secondaryAppId }: LaunchConfig) => {
+  if (primaryAppId) {
+    AppConfig.primaryAppId = primaryAppId;
+  }
+  if (secondaryAppId !== undefined) {
+    AppConfig.secondaryAppId = secondaryAppId;
+  }
+};

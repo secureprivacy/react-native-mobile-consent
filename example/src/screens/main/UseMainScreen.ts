@@ -2,11 +2,11 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import {
   SecurePrivacyMobileConsent,
   SPAuthKey,
+  SPConsentRecollectionReason,
   SPConsentStatus,
   SPLogger,
   Subscription,
 } from '@secureprivacy/react-native-mobile-consent';
-import { SPConsentRecollectionReason } from '../../../../src/enums/SPConsentRecollectionReason';
 import { AppConfig } from '../../AppConfig';
 
 const TAG = 'MainScreen';

@@ -16,7 +16,9 @@ if linkage != nil
   use_frameworks! :linkage => linkage.to_sym
 end
 
-target 'ReactNativeMobileConsentExample' do
+# Two hosts of the same app, sharing every pod: the legacy app lifecycle (AppDelegate owns the window)
+# and the scene-based one (SceneDelegate owns it; required from iOS 27).
+abstract_target 'ReactNativeMobileConsentExampleHosts' do
   config = use_native_modules!
 
   use_react_native!(
@@ -25,6 +27,11 @@ target 'ReactNativeMobileConsentExample' do
     :app_path => "#{Pod::Config.instance.installation_root}/.."
   )
 
+  target 'ReactNativeMobileConsentExample' do
+  end
+
+  target 'ReactNativeMobileConsentExampleScene'
+
   post_install do |installer|
     react_native_post_install(
       installer,
@@ -32,9 +39,5 @@ target 'ReactNativeMobileConsentExample' do
       :mac_catalyst_enabled => false,
       # :ccache_enabled => true
     )
-  end
-
-  target 'ReactNativeMobileConsentExampleTests' do
-    inherit! :complete
   end
 end

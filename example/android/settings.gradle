@@ -6,7 +6,6 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
-//         mavenLocal()
     }
 }
 rootProject.name = 'secureprivacy.reactnativemobileconsent.example'

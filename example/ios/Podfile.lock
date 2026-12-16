@@ -2501,7 +2501,7 @@ PODS:
     - React-perflogger (= 0.83.10)
     - React-utils (= 0.83.10)
     - SocketRocket
-  - ReactNativeMobileConsent (0.2.1):
+  - ReactNativeMobileConsent (0.3.0):
     - boost
     - DoubleConversion
     - fast_float
@@ -2527,10 +2527,8 @@ PODS:
     - ReactCodegen
     - ReactCommon/turbomodule/bridging
     - ReactCommon/turbomodule/core
-    - SecurePrivacyMobileConsent (= 0.3.6)
     - SocketRocket
     - Yoga
-  - SecurePrivacyMobileConsent (0.3.6)
   - SocketRocket (0.7.1)
   - Yoga (0.0.0)
 
@@ -2619,7 +2617,6 @@ DEPENDENCIES:
 
 SPEC REPOS:
   trunk:
-    - SecurePrivacyMobileConsent
     - SocketRocket
 
 EXTERNAL SOURCES:
@@ -2861,11 +2858,10 @@ SPEC CHECKSUMS:
   ReactAppDependencyProvider: 5cc0b8b95a5be99ad92aee2d59bc59987df97753
   ReactCodegen: def1d229e98dfa107fa837df57870ee7b9114a63
   ReactCommon: d71e3b6d0134b09c1ec8e656f81daefae6902a97
-  ReactNativeMobileConsent: 6ded92fb69cd7601b0365919bbc5f1feacb17f9e
-  SecurePrivacyMobileConsent: 16a021bb77e350800aca59bb1939d500f1c037e4
+  ReactNativeMobileConsent: f7b48936bf8e8f84b8f1a589d68a694555bd4b68
   SocketRocket: d4aabe649be1e368d1318fdf28a022d714d65748
   Yoga: d2ed98551adb569fc38be0148666854e1ff60692
 
-PODFILE CHECKSUM: af41303eca6cbcc986cfc0a9778d75bb177f2edc
+PODFILE CHECKSUM: 2ca75bc2b46952445e7076df1ce2c9de506a665a
 
 COCOAPODS: 1.16.2

@@ -7,32 +7,41 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		11B017D313ACCB64FC3CC4E4 /* libPods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 218B6854B5072285313A9758 /* libPods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.a */; };
+		12C27F3691B836767339649F /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
-		1A4331D40E623E89CCAB50CB /* libPods-ReactNativeMobileConsentExample.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F8A0AB55972A943C1B2B64B /* libPods-ReactNativeMobileConsentExample.a */; };
-		224CBEE4C568AB0A384E06FB /* ReactNativeMobileConsentBridgeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08C3C0EC976B3ADDE787DE7F /* ReactNativeMobileConsentBridgeTests.swift */; };
-		5BAE4DFC22111A02C341C2D3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 529506F5F07C82A57C0A167D /* Foundation.framework */; };
+		6740506D3D7DE79D83985053 /* ExampleReactHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DF888B5E0781F24AF460CE4 /* ExampleReactHost.swift */; };
+		70AED98521D8BFDAAFD392EB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA6E87832FE48F190E3DA2AA /* SceneDelegate.swift */; };
+		72CD628955A9B9FC576ED04E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		9F04286FE05FA7AC91CFF2FF /* ExampleReactHost.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DF888B5E0781F24AF460CE4 /* ExampleReactHost.swift */; };
 		A2EFEF2FB471999417653D10 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		BAB5BDA8E6D470698D3A93EB /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 66AB0838EBF6AB77C5D1F857 /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.a */; };
+		C6338CA1D3D6C9304E28B98E /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 84E99722482DDC078D1BD779 /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.a */; };
+		FD46A0261DFC00B1FDBD9411 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		FFEED7DB20DB7C0E98738E96 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5B26867ED4F72601B5A6440A /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		08C3C0EC976B3ADDE787DE7F /* ReactNativeMobileConsentBridgeTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ReactNativeMobileConsentBridgeTests.swift; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* ReactNativeMobileConsentExample.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReactNativeMobileConsentExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = ReactNativeMobileConsentExample/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = ReactNativeMobileConsentExample/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = ReactNativeMobileConsentExample/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		218B6854B5072285313A9758 /* libPods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		3B597D06DB6AE6BC9C9B2100 /* Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.debug.xcconfig"; path = "Target Support Files/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.debug.xcconfig"; sourceTree = "<group>"; };
-		529506F5F07C82A57C0A167D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		5856CA531FFA1B598B421F66 /* ReactNativeMobileConsentExampleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReactNativeMobileConsentExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		1DF888B5E0781F24AF460CE4 /* ExampleReactHost.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExampleReactHost.swift; path = ReactNativeMobileConsentExample/ExampleReactHost.swift; sourceTree = "<group>"; };
+		3F19FA3C82BDB0F182ED0293 /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.release.xcconfig"; path = "Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.release.xcconfig"; sourceTree = "<group>"; };
+		4137B20D0CB316FFC0C10FD9 /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.release.xcconfig"; path = "Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.release.xcconfig"; sourceTree = "<group>"; };
+		5B26867ED4F72601B5A6440A /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		66AB0838EBF6AB77C5D1F857 /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = ReactNativeMobileConsentExample/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = ReactNativeMobileConsentExample/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		84E99722482DDC078D1BD779 /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		8686A69E1DB75295C2A7849E /* Pods-ReactNativeMobileConsentExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReactNativeMobileConsentExample.debug.xcconfig"; path = "Target Support Files/Pods-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExample.debug.xcconfig"; sourceTree = "<group>"; };
-		8F8A0AB55972A943C1B2B64B /* libPods-ReactNativeMobileConsentExample.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-ReactNativeMobileConsentExample.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		9796B3F52D34E7B93C55AC5B /* Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.release.xcconfig"; path = "Target Support Files/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.release.xcconfig"; sourceTree = "<group>"; };
+		8E7450EEF64E6DB9A3DA3490 /* ReactNativeMobileConsentExampleScene.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ReactNativeMobileConsentExampleScene.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		93A901B6DCDE8680E38A2B9F /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.debug.xcconfig"; path = "Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.debug.xcconfig"; sourceTree = "<group>"; };
+		B1660BA8724ED0983EA342AA /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.debug.xcconfig"; path = "Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.debug.xcconfig"; sourceTree = "<group>"; };
+		BA6E87832FE48F190E3DA2AA /* SceneDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+		F0469019EC7FE0BB71FB7275 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		F86C8EE9D5FE53C1FE4BF41D /* Pods-ReactNativeMobileConsentExample.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ReactNativeMobileConsentExample.release.xcconfig"; path = "Target Support Files/Pods-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExample.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -41,16 +50,15 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				1A4331D40E623E89CCAB50CB /* libPods-ReactNativeMobileConsentExample.a in Frameworks */,
+				BAB5BDA8E6D470698D3A93EB /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		BA3EA1A88D02259D8D371371 /* Frameworks */ = {
+		5184656950E7A0F337274CED /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				5BAE4DFC22111A02C341C2D3 /* Foundation.framework in Frameworks */,
-				11B017D313ACCB64FC3CC4E4 /* libPods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.a in Frameworks */,
+				C6338CA1D3D6C9304E28B98E /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +73,7 @@
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				1DF888B5E0781F24AF460CE4 /* ExampleReactHost.swift */,
 			);
 			name = ReactNativeMobileConsentExample;
 			sourceTree = "<group>";
@@ -73,9 +82,9 @@
 			isa = PBXGroup;
 			children = (
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
-				8F8A0AB55972A943C1B2B64B /* libPods-ReactNativeMobileConsentExample.a */,
 				C28CCE14D770ACF527E038D5 /* iOS */,
-				218B6854B5072285313A9758 /* libPods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.a */,
+				66AB0838EBF6AB77C5D1F857 /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.a */,
+				84E99722482DDC078D1BD779 /* libPods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.a */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
@@ -95,7 +104,7 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
-				B751172D20BFC9CE496C6B65 /* ReactNativeMobileConsentExampleTests */,
+				D278C9DFB781016444654375 /* ReactNativeMobileConsentExampleScene */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -106,27 +115,20 @@
 			isa = PBXGroup;
 			children = (
 				13B07F961A680F5B00A75B9A /* ReactNativeMobileConsentExample.app */,
-				5856CA531FFA1B598B421F66 /* ReactNativeMobileConsentExampleTests.xctest */,
+				8E7450EEF64E6DB9A3DA3490 /* ReactNativeMobileConsentExampleScene.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
-		};
-		B751172D20BFC9CE496C6B65 /* ReactNativeMobileConsentExampleTests */ = {
-			isa = PBXGroup;
-			children = (
-				08C3C0EC976B3ADDE787DE7F /* ReactNativeMobileConsentBridgeTests.swift */,
-			);
-			name = ReactNativeMobileConsentExampleTests;
-			path = ReactNativeMobileConsentExampleTests;
-			sourceTree = SOURCE_ROOT;
 		};
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
 			isa = PBXGroup;
 			children = (
 				8686A69E1DB75295C2A7849E /* Pods-ReactNativeMobileConsentExample.debug.xcconfig */,
 				F86C8EE9D5FE53C1FE4BF41D /* Pods-ReactNativeMobileConsentExample.release.xcconfig */,
-				9796B3F52D34E7B93C55AC5B /* Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.release.xcconfig */,
-				3B597D06DB6AE6BC9C9B2100 /* Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.debug.xcconfig */,
+				93A901B6DCDE8680E38A2B9F /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.debug.xcconfig */,
+				3F19FA3C82BDB0F182ED0293 /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.release.xcconfig */,
+				4137B20D0CB316FFC0C10FD9 /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.release.xcconfig */,
+				B1660BA8724ED0983EA342AA /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.debug.xcconfig */,
 			);
 			path = Pods;
 			sourceTree = "<group>";
@@ -134,9 +136,19 @@
 		C28CCE14D770ACF527E038D5 /* iOS */ = {
 			isa = PBXGroup;
 			children = (
-				529506F5F07C82A57C0A167D /* Foundation.framework */,
 			);
 			name = iOS;
+			sourceTree = "<group>";
+		};
+		D278C9DFB781016444654375 /* ReactNativeMobileConsentExampleScene */ = {
+			isa = PBXGroup;
+			children = (
+				5B26867ED4F72601B5A6440A /* AppDelegate.swift */,
+				BA6E87832FE48F190E3DA2AA /* SceneDelegate.swift */,
+				F0469019EC7FE0BB71FB7275 /* Info.plist */,
+			);
+			name = ReactNativeMobileConsentExampleScene;
+			path = ReactNativeMobileConsentExampleScene;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -163,25 +175,26 @@
 			productReference = 13B07F961A680F5B00A75B9A /* ReactNativeMobileConsentExample.app */;
 			productType = "com.apple.product-type.application";
 		};
-		B701895FD5FC3BDF67B6E1FB /* ReactNativeMobileConsentExampleTests */ = {
+		5632C7885E0DA21549B10632 /* ReactNativeMobileConsentExampleScene */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 9CD9135CC553503D3EEE2943 /* Build configuration list for PBXNativeTarget "ReactNativeMobileConsentExampleTests" */;
+			buildConfigurationList = 0F041118ADBC93A800108DA3 /* Build configuration list for PBXNativeTarget "ReactNativeMobileConsentExampleScene" */;
 			buildPhases = (
-				66637B57A574C55EF22C841C /* [CP] Check Pods Manifest.lock */,
-				848BF1976CDE4EB6FF98EA7E /* Sources */,
-				BA3EA1A88D02259D8D371371 /* Frameworks */,
-				36A1EC09C313C8FA94213D4A /* Resources */,
-				CAA8E633AFD5920B4A3640B8 /* [CP] Embed Pods Frameworks */,
-				36C38ABB19853B803337EB1C /* [CP] Copy Pods Resources */,
+				6417CB90078F9505FF6D601E /* [CP] Check Pods Manifest.lock */,
+				84EECE74F85D3E4B149867A9 /* Sources */,
+				5184656950E7A0F337274CED /* Frameworks */,
+				5113C8024D68788401C99825 /* Resources */,
+				683922D3256B1434D6978DF1 /* Bundle React Native code and images */,
+				3416C59A47DE2B8091A8B748 /* [CP] Embed Pods Frameworks */,
+				64848C93D0F174AED7DA8E1C /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = ReactNativeMobileConsentExampleTests;
-			productName = ReactNativeMobileConsentExampleTests;
-			productReference = 5856CA531FFA1B598B421F66 /* ReactNativeMobileConsentExampleTests.xctest */;
-			productType = "com.apple.product-type.bundle.unit-test";
+			name = ReactNativeMobileConsentExampleScene;
+			productName = ReactNativeMobileConsentExampleScene;
+			productReference = 8E7450EEF64E6DB9A3DA3490 /* ReactNativeMobileConsentExampleScene.app */;
+			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
@@ -210,7 +223,7 @@
 			projectRoot = "";
 			targets = (
 				13B07F861A680F5B00A75B9A /* ReactNativeMobileConsentExample */,
-				B701895FD5FC3BDF67B6E1FB /* ReactNativeMobileConsentExampleTests */,
+				5632C7885E0DA21549B10632 /* ReactNativeMobileConsentExampleScene */,
 			);
 		};
 /* End PBXProject section */
@@ -226,10 +239,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		36A1EC09C313C8FA94213D4A /* Resources */ = {
+		5113C8024D68788401C99825 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				FD46A0261DFC00B1FDBD9411 /* LaunchScreen.storyboard in Resources */,
+				12C27F3691B836767339649F /* Images.xcassets in Resources */,
+				72CD628955A9B9FC576ED04E /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -252,24 +268,24 @@
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"\\\"$WITH_ENVIRONMENT\\\" \\\"$REACT_NATIVE_XCODE\\\"\"\n";
 		};
-		36C38ABB19853B803337EB1C /* [CP] Copy Pods Resources */ = {
+		3416C59A47DE2B8091A8B748 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests-resources-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			name = "[CP] Copy Pods Resources";
+			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests-resources-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene-frameworks-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests-resources.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		66637B57A574C55EF22C841C /* [CP] Check Pods Manifest.lock */ = {
+		6417CB90078F9505FF6D601E /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -284,12 +300,49 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
 			showEnvVarsInLog = 0;
+		};
+		64848C93D0F174AED7DA8E1C /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		683922D3256B1434D6978DF1 /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"\\\"$WITH_ENVIRONMENT\\\" \\\"$REACT_NATIVE_XCODE\\\"\"\n";
 		};
 		75DF4300FE5A8B7F7B316B73 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -306,7 +359,7 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ReactNativeMobileConsentExample-checkManifestLockResult.txt",
+				"$(DERIVED_FILE_DIR)/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -319,15 +372,15 @@
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample-frameworks-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExample-frameworks.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		C77D37DD6450D9D930038634 /* [CP] Copy Pods Resources */ = {
@@ -336,32 +389,15 @@
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExample-resources-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExample-resources-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample-resources-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExample-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		CAA8E633AFD5920B4A3640B8 /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests/Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests-frameworks.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample/Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -372,14 +408,17 @@
 			buildActionMask = 2147483647;
 			files = (
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
+				9F04286FE05FA7AC91CFF2FF /* ExampleReactHost.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		848BF1976CDE4EB6FF98EA7E /* Sources */ = {
+		84EECE74F85D3E4B149867A9 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				224CBEE4C568AB0A384E06FB /* ReactNativeMobileConsentBridgeTests.swift in Sources */,
+				6740506D3D7DE79D83985053 /* ExampleReactHost.swift in Sources */,
+				FFEED7DB20DB7C0E98738E96 /* AppDelegate.swift in Sources */,
+				70AED98521D8BFDAAFD392EB /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -388,7 +427,7 @@
 /* Begin XCBuildConfiguration section */
 		13B07F941A680F5B00A75B9A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 8686A69E1DB75295C2A7849E /* Pods-ReactNativeMobileConsentExample.debug.xcconfig */;
+			baseConfigurationReference = 93A901B6DCDE8680E38A2B9F /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -416,7 +455,7 @@
 		};
 		13B07F951A680F5B00A75B9A /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = F86C8EE9D5FE53C1FE4BF41D /* Pods-ReactNativeMobileConsentExample.release.xcconfig */;
+			baseConfigurationReference = 3F19FA3C82BDB0F182ED0293 /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExample.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CLANG_ENABLE_MODULES = YES;
@@ -437,41 +476,6 @@
 				PRODUCT_NAME = ReactNativeMobileConsentExample;
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
-			};
-			name = Release;
-		};
-		5B8769BF8E3A2501CEA453C4 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3B597D06DB6AE6BC9C9B2100 /* Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.debug.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
-				PRODUCT_BUNDLE_IDENTIFIER = ai.secureprivacy.reactnativemobileconsent.example.Tests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_OBJC_BRIDGING_HEADER = "";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-			};
-			name = Debug;
-		};
-		684512D1019B9E14885A8704 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9796B3F52D34E7B93C55AC5B /* Pods-ReactNativeMobileConsentExample-ReactNativeMobileConsentExampleTests.release.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				CODE_SIGN_STYLE = Automatic;
-				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
-				PRODUCT_BUNDLE_IDENTIFIER = ai.secureprivacy.reactnativemobileconsent.example.Tests;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				SDKROOT = iphoneos;
-				SWIFT_OBJC_BRIDGING_HEADER = "";
-				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
 		};
@@ -621,9 +625,72 @@
 			};
 			name = Release;
 		};
+		889AE25F3237B80CDCB4BA94 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4137B20D0CB316FFC0C10FD9 /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = ReactNativeMobileConsentExampleScene/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = secureprivacy.reactnativemobileconsent.example.scene;
+				PRODUCT_NAME = ReactNativeMobileConsentExampleScene;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		D9F823FA814859AE30A8C226 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = B1660BA8724ED0983EA342AA /* Pods-ReactNativeMobileConsentExampleHosts-ReactNativeMobileConsentExampleScene.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = ReactNativeMobileConsentExampleScene/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = secureprivacy.reactnativemobileconsent.example.scene;
+				PRODUCT_NAME = ReactNativeMobileConsentExampleScene;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		0F041118ADBC93A800108DA3 /* Build configuration list for PBXNativeTarget "ReactNativeMobileConsentExampleScene" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				889AE25F3237B80CDCB4BA94 /* Release */,
+				D9F823FA814859AE30A8C226 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "ReactNativeMobileConsentExample" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -638,15 +705,6 @@
 			buildConfigurations = (
 				83CBBA201A601CBA00E9B192 /* Debug */,
 				83CBBA211A601CBA00E9B192 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		9CD9135CC553503D3EEE2943 /* Build configuration list for PBXNativeTarget "ReactNativeMobileConsentExampleTests" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				684512D1019B9E14885A8704 /* Release */,
-				5B8769BF8E3A2501CEA453C4 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

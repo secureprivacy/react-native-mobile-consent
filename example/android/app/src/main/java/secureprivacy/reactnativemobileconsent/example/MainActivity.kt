@@ -1,5 +1,6 @@
 package secureprivacy.reactnativemobileconsent.example
 
+import android.os.Bundle
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
 import com.facebook.react.defaults.DefaultNewArchitectureEntryPoint.fabricEnabled
@@ -18,5 +19,17 @@ class MainActivity : ReactActivity() {
    * which allows you to enable New Architecture with a single boolean flags [fabricEnabled]
    */
   override fun createReactActivityDelegate(): ReactActivityDelegate =
-      DefaultReactActivityDelegate(this, mainComponentName, fabricEnabled)
+      object : DefaultReactActivityDelegate(this, mainComponentName, fabricEnabled) {
+        // App IDs can be passed at launch as intent extras; they reach JS as initial props.
+        override fun getLaunchOptions(): Bundle? {
+          val extras = intent?.extras ?: return null
+          return Bundle().apply {
+            LAUNCH_CONFIG_KEYS.forEach { key -> extras.getString(key)?.let { putString(key, it) } }
+          }
+        }
+      }
+
+  private companion object {
+    val LAUNCH_CONFIG_KEYS = listOf("primaryAppId", "secondaryAppId")
+  }
 }

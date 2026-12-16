@@ -18,6 +18,9 @@ For iOS, install pods:
 cd ios && pod install
 ```
 
+`pod install` downloads the native iOS SDK (a checksum-verified xcframework, about 1.3 MB) the
+first time, so it needs network access once. No Podfile changes are needed.
+
 ------------------------------------------------------------------------
 
 ## Quick Start
@@ -25,16 +28,22 @@ cd ios && pod install
 ``` ts
 import { SecurePrivacyMobileConsent } from '@secureprivacy/react-native-mobile-consent';
 
-await SecurePrivacyMobileConsent.initialiseSDK(
+const result = await SecurePrivacyMobileConsent.initialiseSDK(
+  // Android
   {
     applicationId: 'ANDROID_APP_ID',
-    authKey: 'ANDROID_AUTH_KEY',
+    secondaryApplicationId: 'ANDROID_SECONDARY_APP_ID', // optional
   },
+  // iOS
   {
     applicationId: 'IOS_APP_ID',
-    authKey: 'IOS_AUTH_KEY',
+    secondaryApplicationId: 'IOS_SECONDARY_APP_ID', // optional
   }
 );
+
+if (result.code === 200) {
+  // Initialised: show the consent banner, read the consent status, ...
+}
 ```
 
 ------------------------------------------------------------------------

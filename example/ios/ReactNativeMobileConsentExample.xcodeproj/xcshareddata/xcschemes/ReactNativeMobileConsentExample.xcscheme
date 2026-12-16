@@ -28,26 +28,6 @@
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "ReactNativeMobileConsentExampleTests.xctest"
-               BlueprintName = "ReactNativeMobileConsentExampleTests"
-               ReferencedContainer = "container:ReactNativeMobileConsentExample.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
-         <TestableReference
-            skipped = "NO">
-            <BuildableReference
-               BuildableIdentifier = "primary"
-               BlueprintIdentifier = "B701895FD5FC3BDF67B6E1FB"
-               BuildableName = "ReactNativeMobileConsentExampleTests.xctest"
-               BlueprintName = "ReactNativeMobileConsentExampleTests"
-               ReferencedContainer = "container:ReactNativeMobileConsentExample.xcodeproj">
-            </BuildableReference>
-         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction
